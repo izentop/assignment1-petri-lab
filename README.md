@@ -27,7 +27,7 @@ All tests passing:
 
 ![Tests](docs/screenshots/out-5.png)
 
-Class diagram: [docs/classes.png](docs/classes.png)
+Class diagram: ![docs/classes.png](docs/classes.png)
 
 ## 4. In my own words
 
