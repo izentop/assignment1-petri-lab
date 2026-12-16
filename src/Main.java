@@ -3,7 +3,7 @@ public class Main {
     // test Main
     Microbe a = new Microbe("A", "E.coli", 500, -3);
     System.out.println(a.getName() + " " + a.getSpecies() + " "
-      + a.getEnergy() + " " + a.getSize());
+            + a.getEnergy() + " " + a.getSize());
 
     Microbe b = new Microbe("B", "Yeast");
     System.out.println(b.getName() + " " + b.getEnergy() + " " + b.getSize());
