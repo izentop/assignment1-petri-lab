@@ -1,6 +1,6 @@
 # Petri Lab: Grow Your First Colony
 
-1. What the program does
+## 1. What the program does
 
 This program shows the life of a small colony of microbes in a Petri dish. Microbes can eat, use energy, divide and die. The dish keeps them in an array and moves time tick by tick. All data is private, so other code cannot put wrong values in it.
 
